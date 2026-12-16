@@ -1,0 +1,14 @@
+[user]
+	name = Ata Atasoy
+	email = ataatasoy2013@gmail.com
+[init]
+	defaultBranch = main
+[pull]
+	rebase = true
+[core]
+	editor = vim
+[alias]
+	st = status -sb
+	co = checkout
+	br = branch
+	lg = log --oneline --graph --decorate --all
